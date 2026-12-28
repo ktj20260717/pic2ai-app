@@ -1,6 +1,6 @@
 # Pic2AI
 
-**찍고, AI를 고르면 끝.** 사진과 할 일을 폰에 깔린 AI 앱으로 바로 넘겨 주는 안드로이드 앱입니다.
+**찍고, AI를 고르면 끝.** 사진을 찍고 챗지피티, 클로드, 제미나이 등 원하는 AI 앱으로 원하는 작업지시와 함께 쉽고 간편하게 바로 넘겨 주는 무료 안드로이드 앱입니다.
 
 ### [⬇ Pic2AI 설치 파일 내려받기](https://github.com/ktj20260717/pic2ai-app/releases/latest/download/Pic2AI.apk)
 
